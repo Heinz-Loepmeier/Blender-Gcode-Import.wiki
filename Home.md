@@ -27,7 +27,7 @@ _in a second step moprh between shapeskeys of original und randomized mesh using
 
 ***
 # Manual path editing
-_Subtle layer offset to achieve a pressfit for a linear potentiometer in a controller housing_
+_Subtle layer offset to achieve a pressfit for a linear potentiometer in a controller housing:_
 ![](https://github.com/Heinz-Loepmeier/Blender-Gcode-Import/blob/master/docs/adding_nodges_2.gif?raw=true)
 
 
