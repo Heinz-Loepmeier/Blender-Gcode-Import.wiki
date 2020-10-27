@@ -1,4 +1,4 @@
-Here are some examples of editing Gcode paths Blenders internal tools
+Here are some examples of editing toolpaths with Blenders internal tools
 
 # Animation of the print with Blenders 'Build' modifier
 _convert to curve_:
