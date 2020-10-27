@@ -25,6 +25,10 @@ _Temp Z extrude to create faces and have access to Blenders weight painting tool
 _in a second step moprh between shapeskeys of original und randomized mesh using the weightmap:_
 ![](https://github.com/Heinz-Loepmeier/Blender-Gcode-Import/blob/master/docs/2_summary_shorter_new_new.gif?raw=true)
 
+***
+# Manual path editing
+_Subtle layer offset to achieve a pressfit for a linear potentiometer in acontroller housing_
+![](https://github.com/Heinz-Loepmeier/Blender-Gcode-Import/blob/master/docs/adding_nodges_2.gif?raw=true)
 
 
 
