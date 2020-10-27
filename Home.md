@@ -1,6 +1,6 @@
 Here are some examples of editing Gcode paths Blenders internal tools
 
-# Animation of the print with Blender 'Built' modifier
+# Animation of the print with Blenders 'Build' modifier
 _convert to curve_:
 ![](https://github.com/Heinz-Loepmeier/Blender-Gcode-Import/blob/master/docs/convert_to_curve.gif?raw=true)  
 
