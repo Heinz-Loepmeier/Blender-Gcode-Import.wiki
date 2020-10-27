@@ -9,9 +9,13 @@ _adding a built modifier will animate the curve when you press play in the timel
 ![](https://github.com/Heinz-Loepmeier/Blender-Gcode-Import/blob/master/docs/built_modifier.gif?raw=true)
 
 
+***
+
 # Non-Planar printing with Lattice and shrinkwrap modifier
 _Gcode deformation with Lattice modifier and Lattice 'shrinkwraped' to underlaying support:_
 ![](https://github.com/Heinz-Loepmeier/Blender-Gcode-Import/blob/master/docs/non-planar.gif?raw=true)
+
+***
 
 # Selective 'fuzzy skin'
 _'randomize' curve tool for deformation of original mesh_
