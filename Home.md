@@ -2,7 +2,7 @@ Here are some examples of editing toolpaths with Blenders internal tools
 
 # Animation of the print with Blenders 'Build' modifier
 _convert to curve_:
-![](https://github.com/Heinz-Loepmeier/Blender-Gcode-Import/blob/master/docs/convert_to_curve.gif?raw=true)  
+![](https://raw.githubusercontent.com/Heinz-Loepmeier/wiki-sources/main/gcode-importer-docs/convert_to_curve.gif)  
 
 
 _adding a built modifier will animate the curve when you press play in the timeline:_
